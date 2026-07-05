@@ -1,0 +1,50 @@
+PROPRIETARY LICENSE
+
+Copyright (c) 2026 Muhammad Almas Albirra Hamid
+Proyek: SITUMA - Sistem Tugas Mahasiswa
+Seluruh hak cipta dilindungi.
+
+1. KEPEMILIKAN
+   Seluruh kode sumber, aset (gambar, logo, ikon), dokumentasi, dan bagian
+   lain dari proyek ini ("Perangkat Lunak") adalah milik penuh dan hak cipta
+   eksklusif Muhammad Almas Albirra Hamid ("Pemilik").
+
+2. LARANGAN TANPA IZIN
+   Tanpa izin tertulis terlebih dahulu dari Pemilik, TIDAK ADA seorang pun
+   yang diperbolehkan untuk:
+   a. Mengunduh, menyalin, atau mendistribusikan Perangkat Lunak ini
+      dalam bentuk apa pun, sebagian maupun keseluruhan;
+   b. Mengubah, memodifikasi, mengedit, atau membuat karya turunan
+      (derivative work) dari Perangkat Lunak ini;
+   c. Menggunakan Perangkat Lunak ini untuk keperluan pribadi, akademik,
+      komersial, atau tujuan lain apa pun;
+   d. Mempublikasikan ulang, meng-upload ke repositori publik, atau
+      membagikan Perangkat Lunak ini kepada pihak ketiga.
+
+3. CARA MEMINTA IZIN
+   Setiap pihak yang ingin mengunduh, menggunakan, mengedit, atau
+   mendistribusikan Perangkat Lunak ini wajib menghubungi dan mendapatkan
+   izin tertulis (termasuk melalui pesan elektronik) dari Pemilik terlebih
+   dahulu:
+
+   Nama    : Muhammad Almas Albirra Hamid
+   Email   : seriesmomoru@gmail.com
+   LinkedIn: https://www.linkedin.com/in/muhammad-almas-albirra-hamid-3812202b8
+
+   Izin yang diberikan bersifat kasus-per-kasus, tidak otomatis berlaku
+   untuk permintaan lain, dan dapat dicabut sewaktu-waktu oleh Pemilik.
+
+4. TIDAK ADA GARANSI
+   PERANGKAT LUNAK INI DISEDIAKAN "SEBAGAIMANA ADANYA", TANPA GARANSI
+   APA PUN, BAIK TERSURAT MAUPUN TERSIRAT. PEMILIK TIDAK BERTANGGUNG
+   JAWAB ATAS KERUSAKAN ATAU KERUGIAN APA PUN YANG TIMBUL DARI PENGGUNAAN
+   PERANGKAT LUNAK INI OLEH PIHAK YANG TIDAK BERWENANG.
+
+5. PELANGGARAN
+   Setiap penggunaan, penyalinan, pengeditan, atau pendistribusian yang
+   dilakukan tanpa izin tertulis dari Pemilik merupakan pelanggaran hak
+   cipta dan dapat ditindaklanjuti sesuai peraturan perundang-undangan
+   yang berlaku mengenai Hak Kekayaan Intelektual.
+
+Dengan mengakses repositori atau berkas ini, Anda menyatakan telah membaca,
+memahami, dan menyetujui seluruh ketentuan lisensi di atas.
